@@ -1,0 +1,21 @@
+Segment_Type,Topic,Time_of_Day,Duration,Host_Popularity,Listener_Calls,SMS_Count,Social_Media_Mentions,Engagement_Level
+Music,Afrobeat,Evening,15,9,70,100,180,High
+Music,Amapiano,Night,20,8,60,85,150,High
+Talk Show,Relationships,Afternoon,40,7,30,50,80,Medium
+News,Politics,Morning,30,5,15,20,35,Low
+Interview,Sports,Evening,25,8,45,60,110,High
+Entertainment,Celebrity News,Night,20,9,75,90,200,High
+Sports,Football,Evening,30,8,55,70,130,High
+Talk Show,Health,Morning,35,6,25,30,50,Medium
+News,Business,Afternoon,25,4,10,15,20,Low
+Interview,Technology,Night,20,7,40,55,95,Medium
+Music,Gospel,Morning,15,7,35,45,90,Medium
+Sports,Basketball,Afternoon,25,6,28,40,75,Medium
+Entertainment,Trending Topics,Evening,20,9,80,100,210,High
+News,Current Affairs,Night,35,4,12,18,30,Low
+Talk Show,Education,Morning,45,6,20,28,55,Medium
+Music,Hip Hop,Night,18,9,72,92,190,High
+Interview,AI,Evening,22,8,50,65,125,High
+Sports,Football,Night,28,7,42,58,115,Medium
+Entertainment,Celebrity News,Afternoon,18,8,60,80,160,High
+News,Politics,Morning,40,3,8,12,18,Low
